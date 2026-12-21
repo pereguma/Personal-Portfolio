@@ -25,6 +25,7 @@ export const es = {
       "Perfil híbrido negocio–tecnología. Acompaño cada iniciativa de IA de principio a fin: priorizarla, analizar el proceso, diseñar la solución, implantarla y formar a quien la va a usar.",
       "Microsoft 365 y Power Platform cuando basta con eso; desarrollo propio (Python, Next.js, APIs en la nube) cuando hace falta más. Siempre con IA generativa integrada y con desarrollo asistido por IA (Claude Code).",
       "También me ocupo del gobierno de la IA: priorización, seguimiento del retorno, una política de uso alineada con el AI Act y la formación en Microsoft Copilot y otras herramientas de IA.",
+      "Me mantengo en formación constante en los fundamentos y las novedades de la IA, y amplío mi base técnica en redes, cloud y seguridad mediante cursos oficiales y aprendizaje autodidacta.",
     ],
   },
   experience: {
@@ -32,7 +33,7 @@ export const es = {
     entries: [
       {
         company: "Posimat",
-        location: "Barcelona",
+        location: "Barcelona · Fabricante de maquinaria de envasado",
         period: "Octubre 2026 – Actualidad",
         duration: "Actual",
         subRoles: [
@@ -40,10 +41,10 @@ export const es = {
             role: "AI Manager",
             period: "Octubre 2026 – Actualidad",
             highlights: [
-              "Cartera de IA: gestiono las iniciativas de todos los departamentos, con un proceso digital de peticiones, priorización y seguimiento del retorno",
+              "Cartera de IA: lidero más de 30 proyectos al año en todos los departamentos, con un proceso digital de peticiones, priorización y seguimiento del ROI",
               "Soluciones implantadas: generación automática de documentos comerciales y técnicos, aplicaciones de negocio con Power Apps y desarrollo web propio, y agentes de Microsoft Copilot",
-              "Integración de modelos de IA generativa con Microsoft 365, el ERP y servicios en la nube",
-              "Gobierno: política de uso de IA alineada con el AI Act y formación en Microsoft Copilot y otras herramientas de IA para los equipos",
+              "Integración de modelos de IA generativa con Microsoft 365, Microsoft Dynamics (ERP) y servicios en la nube",
+              "Gobierno y adopción: política de uso de IA alineada con el AI Act y más de 50 personas formadas en Microsoft Copilot y otras herramientas de IA",
             ],
           },
         ],
@@ -51,12 +52,12 @@ export const es = {
       {
         company: "Consultoría independiente",
         location: "Barcelona",
-        period: "2024 – 2026",
-        duration: "2 años",
+        period: "2025 – 2026",
+        duration: "1 año",
         subRoles: [
           {
             role: "AI & Automation Consultant",
-            period: "2024 – 2026",
+            period: "2025 – 2026",
             highlights: [
               "Automatización de procesos con Power Automate, Power Apps y Power Pages",
               "Prototipos de IA aplicada (LLMs, agentes, RAG) en flujos de negocio",
@@ -74,9 +75,9 @@ export const es = {
             role: "Customer Quality Engineer",
             period: "2023 – 2024",
             highlights: [
-              "Análisis de causa raíz (8D) y planes de acción sobre procesos productivos y de calidad",
-              "Coordinación multifuncional (I+D, Producción, Comercial) y gestión de stakeholders",
-              "Uso de SAP y reporting para trazabilidad, seguimiento de KPIs y toma de decisiones",
+              "Gestión de reclamaciones internacionales: análisis de causa raíz (8D), planes de acción y seguimiento de KPIs",
+              "Coordinación multifuncional (I+D, Producción, Comercial) y gestión de stakeholders para estandarizar procesos y evitar recurrencias",
+              "SAP y reporting para trazabilidad, KPIs y toma de decisiones; controles preventivos para reducir scrap y no calidad",
             ],
           },
         ],
@@ -91,7 +92,7 @@ export const es = {
             role: "Quality Management Systems Engineer",
             period: "2021 – 2023",
             highlights: [
-              "Diseño y estandarización de procesos operativos y sistemas de gestión de calidad",
+              "Diseño y estandarización de procesos operativos y sistemas de gestión de calidad, con implantación y seguimiento de KPIs",
               "Proyectos Lean (A3, mejora continua) y gestión del cambio en planta",
               "Auditorías internas, de cliente y de terceros (P&G 20 Critical Components)",
             ],
@@ -100,7 +101,7 @@ export const es = {
             role: "Becario I+D – Soporte Multidepartamental",
             period: "2019 – 2021",
             highlights: [
-              "Base analítica: análisis de datos, soporte técnico a I+D y organización operativa",
+              "Análisis de datos, soporte técnico a I+D, organización del laboratorio y apoyo a proyectos de estandarización",
             ],
           },
         ],
@@ -131,7 +132,7 @@ export const es = {
       },
       {
         degree: "Grado en Administración y Dirección de Empresas",
-        institution: "Universitat Oberta de Catalunya",
+        institution: "Universitat Oberta de Catalunya (UOC)",
         year: "2017 – 2021",
         highlight: false,
       },
@@ -143,7 +144,7 @@ export const es = {
       },
     ],
     complementary: [
-      { name: "Gestión e Implementación de la Cyberseguridad", year: "2026" },
+      { name: "Gestión e Implementación de la Ciberseguridad", year: "2026" },
       { name: "Fundamentos de Programación en Python", year: "2026" },
       { name: "Certificación Microsoft Azure Administrator Associate", year: "2026" },
       { name: "AWS Cloud Practitioner Essentials", year: "2026" },
@@ -151,6 +152,12 @@ export const es = {
       { name: "IA aplicada a Marketing Digital", year: "2024" },
       { name: "PEFC Certification", year: "2022" },
       { name: "P&G Quality Training Program – 20 Critical Components", year: "2021" },
+    ],
+    languagesHeading: "Idiomas",
+    languages: [
+      { name: "Catalán", level: "Nativo" },
+      { name: "Castellano", level: "Nativo" },
+      { name: "Inglés", level: "Nivel C1" },
     ],
   },
   projects: {
@@ -177,14 +184,14 @@ export const es = {
         ],
         quality: "Tests automáticos, revisión de seguridad y documentación técnica y de usuario.",
         estimatedSaving: "Unas 30 horas al mes en el equipo comercial (cálculo previo a la implantación).",
-        measuredResult: "En fase de pruebas; aún no hay medición en producción.",
+        measuredResult: "Más de 40 ofertas generadas al mes y más de 30 minutos ahorrados por oferta.",
       },
       {
         title: "App de registro de intervenciones técnicas",
         subtitle: "Proyecto en empresa industrial",
         year: "2026",
         description: "App móvil para que los técnicos de servicio registren horas, gastos e incidencias en casa del cliente, con su firma, y la facturación salga preparada.",
-        skills: ["Power Apps", "SharePoint", "Copilot Agents", "Low-Code", "ERP Integration"],
+        skills: ["Power Apps", "SharePoint", "Copilot Agents", "Low-Code", "ERP Integration", "Claude Code"],
         image: "project-field-service",
         problem: "Los partes de trabajo se transcribían a mano para poder facturar.",
         solution: [
@@ -217,23 +224,23 @@ export const es = {
     categories: [
       {
         title: "IA generativa y agentes",
-        skills: ["Microsoft 365 Copilot", "Copilot Studio", "Agentes de Copilot", "Claude", "Gemini", "Azure OpenAI", "Prompt Engineering", "RAG", "MCP"],
+        skills: ["Microsoft 365 Copilot", "Copilot Studio", "Agentes de Copilot", "Claude", "Gemini", "Azure OpenAI", "Prompt Engineering", "RAG", "MCP", "APIs de LLMs (OpenAI, Anthropic)", "n8n"],
       },
       {
         title: "Microsoft 365 y Power Platform",
-        skills: ["Power Automate", "Power Apps", "Power Pages", "Dataverse", "SharePoint", "Teams"],
+        skills: ["Power Automate", "Power Apps", "Power Pages", "Dataverse", "SharePoint", "Teams", "Power BI", "Microsoft Dynamics"],
       },
       {
         title: "Desarrollo y cloud",
-        skills: ["Python", "FastAPI", "TypeScript", "Next.js", "React", "PostgreSQL", "GitHub", "REST APIs", "Claude Code"],
+        skills: ["Python", "FastAPI", "TypeScript", "Next.js", "React", "PostgreSQL", "GitHub", "REST APIs", "Claude Code", "Git", "CLI", "Cloud Computing (Azure, AWS, Railway)"],
       },
       {
         title: "Gestión de proyectos de IA",
-        skills: ["Priorización y cartera", "Cálculo de ROI", "Proveedores y licencias", "Documentación técnica", "Seguridad"],
+        skills: ["Priorización y cartera", "Cálculo de ROI", "Proveedores y licencias", "Documentación técnica", "Seguridad", "Identificación de casos de uso", "Business case"],
       },
       {
         title: "Adopción y gobierno",
-        skills: ["Formación en Copilot", "Gestión del cambio", "Política de IA alineada con el AI Act", "Análisis de procesos", "Lean"],
+        skills: ["Formación en Copilot", "Gestión del cambio", "Política de IA alineada con el AI Act", "Análisis de procesos", "Lean", "Política de IA (RGPD)", "Seguridad de datos en Copilot"],
       },
       {
         title: "Gestión de Calidad y Proyectos",

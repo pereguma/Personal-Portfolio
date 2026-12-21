@@ -25,6 +25,7 @@ export const en = {
       "Hybrid business–technology profile. I guide every AI initiative from start to finish: prioritising it, analysing the process, designing the solution, implementing it and training the people who will use it.",
       "Microsoft 365 and Power Platform when they are sufficient; custom development (Python, Next.js, cloud APIs) when more is needed. Always with integrated generative AI and AI-assisted development (Claude Code).",
       "I am also responsible for AI governance: prioritisation, return tracking, a usage policy aligned with the AI Act and training in Microsoft Copilot and other AI tools.",
+      "I continuously study AI foundations and new developments, and broaden my technical grounding in networking, cloud and security through official courses and self-directed learning.",
     ],
   },
   experience: {
@@ -32,7 +33,7 @@ export const en = {
     entries: [
       {
         company: "Posimat",
-        location: "Barcelona",
+        location: "Barcelona · Packaging machinery manufacturer",
         period: "October 2026 – Present",
         duration: "Current",
         subRoles: [
@@ -40,10 +41,10 @@ export const en = {
             role: "AI Manager",
             period: "October 2026 – Present",
             highlights: [
-              "AI portfolio: I manage initiatives across all departments through a digital process for requests, prioritisation and return tracking",
+              "AI portfolio: I lead more than 30 projects per year across all departments through a digital process for requests, prioritisation and ROI tracking",
               "Implemented solutions: automated generation of commercial and technical documents, business applications built with Power Apps and custom web development, and Microsoft Copilot agents",
-              "Integration of generative AI models with Microsoft 365, the ERP and cloud services",
-              "Governance: AI usage policy aligned with the AI Act and training in Microsoft Copilot and other AI tools for teams",
+              "Integration of generative AI models with Microsoft 365, Microsoft Dynamics (ERP) and cloud services",
+              "Governance and adoption: an AI usage policy aligned with the AI Act and more than 50 people trained in Microsoft Copilot and other AI tools",
             ],
           },
         ],
@@ -51,12 +52,12 @@ export const en = {
       {
         company: "Independent Consulting",
         location: "Barcelona",
-        period: "2024 – 2026",
-        duration: "2 years",
+        period: "2025 – 2026",
+        duration: "1 year",
         subRoles: [
           {
             role: "AI & Automation Consultant",
-            period: "2024 – 2026",
+            period: "2025 – 2026",
             highlights: [
               "Process automation with Power Automate, Power Apps and Power Pages",
               "Applied AI prototypes (LLMs, agents, RAG) within business workflows",
@@ -74,9 +75,9 @@ export const en = {
             role: "Customer Quality Engineer",
             period: "2023 – 2024",
             highlights: [
-              "Root cause analysis (8D) and action plans on production and quality processes",
-              "Cross-functional coordination (R&D, Production, Sales) and stakeholder management",
-              "Use of SAP and reporting for traceability, KPI tracking and decision-making",
+              "International customer complaint management: root cause analysis (8D), action plans and KPI tracking",
+              "Cross-functional coordination (R&D, Production, Sales) and stakeholder management to standardise processes and prevent recurrence",
+              "SAP and reporting for traceability, KPIs and decision-making; preventive controls to reduce scrap and quality failures",
             ],
           },
         ],
@@ -91,7 +92,7 @@ export const en = {
             role: "Quality Management Systems Engineer",
             period: "2021 – 2023",
             highlights: [
-              "Design and standardisation of operational processes and quality management systems",
+              "Design and standardisation of operational processes and quality management systems, including KPI implementation and tracking",
               "Lean projects (A3, continuous improvement) and change management on the shop floor",
               "Internal, customer and third-party audits (P&G 20 Critical Components)",
             ],
@@ -100,7 +101,7 @@ export const en = {
             role: "R&D Intern – Multi-department Support",
             period: "2019 – 2021",
             highlights: [
-              "Analytical foundation: data analysis, R&D technical support and operational organisation",
+              "Data analysis, R&D technical support, laboratory organisation and support for process standardisation projects",
             ],
           },
         ],
@@ -131,7 +132,7 @@ export const en = {
       },
       {
         degree: "Bachelor's in Business Administration",
-        institution: "Universitat Oberta de Catalunya",
+        institution: "Universitat Oberta de Catalunya (UOC)",
         year: "2017 – 2021",
         highlight: false,
       },
@@ -151,6 +152,12 @@ export const en = {
       { name: "AI Applied to Digital Marketing", year: "2024" },
       { name: "PEFC Certification", year: "2022" },
       { name: "P&G Quality Training Program – 20 Critical Components", year: "2021" },
+    ],
+    languagesHeading: "Languages",
+    languages: [
+      { name: "Catalan", level: "Native" },
+      { name: "Spanish", level: "Native" },
+      { name: "English", level: "C1 level" },
     ],
   },
   projects: {
@@ -177,14 +184,14 @@ export const en = {
         ],
         quality: "Automated tests, security review, and technical and user documentation.",
         estimatedSaving: "Approximately 30 hours per month for the sales team (pre-implementation estimate).",
-        measuredResult: "In testing; no production measurement is available yet.",
+        measuredResult: "More than 40 proposals generated per month and more than 30 minutes saved per proposal.",
       },
       {
         title: "Technical service intervention logging app",
         subtitle: "Industrial company project",
         year: "2026",
         description: "Mobile app for service technicians to log hours, expenses and issues at the customer's site, capture their signature and prepare invoicing.",
-        skills: ["Power Apps", "SharePoint", "Copilot Agents", "Low-Code", "ERP Integration"],
+        skills: ["Power Apps", "SharePoint", "Copilot Agents", "Low-Code", "ERP Integration", "Claude Code"],
         image: "project-field-service",
         problem: "Work reports were manually transcribed before they could be invoiced.",
         solution: [
@@ -217,23 +224,23 @@ export const en = {
     categories: [
       {
         title: "Generative AI and agents",
-        skills: ["Microsoft 365 Copilot", "Copilot Studio", "Copilot Agents", "Claude", "Gemini", "Azure OpenAI", "Prompt Engineering", "RAG", "MCP"],
+        skills: ["Microsoft 365 Copilot", "Copilot Studio", "Copilot Agents", "Claude", "Gemini", "Azure OpenAI", "Prompt Engineering", "RAG", "MCP", "LLM APIs (OpenAI, Anthropic)", "n8n"],
       },
       {
         title: "Microsoft 365 and Power Platform",
-        skills: ["Power Automate", "Power Apps", "Power Pages", "Dataverse", "SharePoint", "Teams"],
+        skills: ["Power Automate", "Power Apps", "Power Pages", "Dataverse", "SharePoint", "Teams", "Power BI", "Microsoft Dynamics"],
       },
       {
         title: "Development and cloud",
-        skills: ["Python", "FastAPI", "TypeScript", "Next.js", "React", "PostgreSQL", "GitHub", "REST APIs", "Claude Code"],
+        skills: ["Python", "FastAPI", "TypeScript", "Next.js", "React", "PostgreSQL", "GitHub", "REST APIs", "Claude Code", "Git", "CLI", "Cloud Computing (Azure, AWS, Railway)"],
       },
       {
         title: "AI project management",
-        skills: ["Portfolio prioritisation", "ROI calculation", "Vendors and licensing", "Technical documentation", "Security"],
+        skills: ["Portfolio prioritisation", "ROI calculation", "Vendors and licensing", "Technical documentation", "Security", "Use case identification", "Business cases"],
       },
       {
         title: "Adoption and governance",
-        skills: ["Copilot training", "Change management", "AI policy aligned with the AI Act", "Process analysis", "Lean"],
+        skills: ["Copilot training", "Change management", "AI policy aligned with the AI Act", "Process analysis", "Lean", "AI policy (GDPR)", "Copilot data security"],
       },
       {
         title: "Quality and Project Management",

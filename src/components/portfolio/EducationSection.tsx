@@ -85,6 +85,20 @@ const EducationSection = () => {
             </div>
           </div>
         </AnimatedSection>
+        <AnimatedSection delay={0.3}>
+          <div className="mt-14">
+            <h3 className="font-display text-xl font-semibold text-foreground mb-6">
+              {t.education.languagesHeading}
+            </h3>
+            <ul className="flex flex-wrap gap-3">
+              {t.education.languages.map((language) => (
+                <li key={language.name} className="text-sm font-medium px-4 py-2 rounded-lg bg-card border border-border text-foreground">
+                  {language.name} <span className="text-muted-foreground">· {language.level}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </AnimatedSection>
       </div>
     </section>
   );

@@ -1,4 +1,4 @@
-import { Linkedin, Mail, Download, Github } from "lucide-react";
+import { Linkedin, Mail, Download, Github, Phone, MapPin } from "lucide-react";
 import AnimatedSection from "./AnimatedSection";
 import { personalInfo } from "@/data/portfolio-data";
 import { useTranslations } from "@/i18n/useTranslations";
@@ -19,6 +19,16 @@ const ContactSection = () => {
         </AnimatedSection>
 
         <AnimatedSection delay={0.2}>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6 text-sm text-muted-foreground">
+            <a href={personalInfo.phoneHref} className="inline-flex items-center gap-2 hover:text-foreground transition-colors">
+              <Phone size={16} aria-hidden="true" />
+              {personalInfo.phone}
+            </a>
+            <span className="inline-flex items-center gap-2">
+              <MapPin size={16} aria-hidden="true" />
+              {personalInfo.location}
+            </span>
+          </div>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a
               href={personalInfo.linkedin}
