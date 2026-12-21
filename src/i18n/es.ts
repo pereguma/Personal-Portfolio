@@ -11,20 +11,20 @@ export const es = {
   hero: {
     downloadCv: "Descargar CV",
     contact: "Contactar",
-    title: "AI Implementation Lead · Automatización y IA aplicada a la industria",
+    title: "AI Manager",
     subtitle: "Lidero la implantación de la inteligencia artificial en una empresa industrial, desde la detección de la necesidad hasta la solución en producción. Combino Microsoft 365, Power Platform y desarrollo a medida con IA generativa para automatizar procesos reales.",
   },
   about: {
     heading: "¿Quién soy?",
     paragraph:
-      "Ingeniero de Organización Industrial y graduado en ADE, con un posgrado en Gestión de la IA y Data Science. Hoy lidero la implantación de IA en un fabricante de maquinaria de envasado. Vengo de la calidad y la mejora continua en planta, y por eso mi punto de partida siempre es el proceso, no la tecnología.",
+      "Ingeniero de Organización Industrial y graduado en ADE, con un posgrado en Gestión de la IA y Data Science. Hoy lidero la implantación de IA en un fabricante de maquinaria de envasado. Vengo de la calidad y la mejora continua en planta, y me estoy especializando en Inteligencia Artificial y en los fundamentos técnicos que la sustentan, desde las redes hasta la seguridad.",
   },
   profile: {
     heading: "Perfil Profesional",
     paragraphs: [
       "Perfil híbrido negocio–tecnología. Acompaño cada iniciativa de IA de principio a fin: priorizarla, analizar el proceso, diseñar la solución, implantarla y formar a quien la va a usar.",
       "Microsoft 365 y Power Platform cuando basta con eso; desarrollo propio (Python, Next.js, APIs en la nube) cuando hace falta más. Siempre con IA generativa integrada y con desarrollo asistido por IA (Claude Code).",
-      "También me ocupo del gobierno de la IA: priorización, seguimiento del retorno, una política de uso alineada con el AI Act y la formación en Microsoft Copilot.",
+      "También me ocupo del gobierno de la IA: priorización, seguimiento del retorno, una política de uso alineada con el AI Act y la formación en Microsoft Copilot y otras herramientas de IA.",
     ],
   },
   experience: {
@@ -37,13 +37,13 @@ export const es = {
         duration: "Actual",
         subRoles: [
           {
-            role: "AI Implementation Lead",
+            role: "AI Manager",
             period: "Octubre 2026 – Actualidad",
             highlights: [
               "Cartera de IA: gestiono las iniciativas de todos los departamentos, con un proceso digital de peticiones, priorización y seguimiento del retorno",
               "Soluciones implantadas: generación automática de documentos comerciales y técnicos, aplicaciones de negocio con Power Apps y desarrollo web propio, y agentes de Microsoft Copilot",
               "Integración de modelos de IA generativa con Microsoft 365, el ERP y servicios en la nube",
-              "Gobierno: política de uso de IA alineada con el AI Act y formación en Microsoft Copilot para los equipos",
+              "Gobierno: política de uso de IA alineada con el AI Act y formación en Microsoft Copilot y otras herramientas de IA para los equipos",
             ],
           },
         ],
@@ -143,6 +143,7 @@ export const es = {
       },
     ],
     complementary: [
+      { name: "Gestión e Implementación de la Cyberseguridad", year: "2026" },
       { name: "Fundamentos de Programación en Python", year: "2026" },
       { name: "Certificación Microsoft Azure Administrator Associate", year: "2026" },
       { name: "AWS Cloud Practitioner Essentials", year: "2026" },
@@ -233,6 +234,10 @@ export const es = {
       {
         title: "Adopción y gobierno",
         skills: ["Formación en Copilot", "Gestión del cambio", "Política de IA alineada con el AI Act", "Análisis de procesos", "Lean"],
+      },
+      {
+        title: "Gestión de Calidad y Proyectos",
+        skills: ["Sistemas de gestión de calidad", "Estandarización de procesos", "Análisis de causa raíz (8D)", "Lean y mejora continua (A3)", "Auditorías internas y de cliente", "Coordinación multifuncional", "Gestión de proyectos"],
       },
     ],
   },

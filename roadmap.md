@@ -1,7 +1,6 @@
 # Tareas actuales
 
-- [x] Sustituir Hero, Quién soy, Perfil, Experiencia, Proyectos y Skills en ES, EN y CA.
-- [x] Aplicar la corrección de Formación y el nuevo texto de Contacto.
-- [x] Crear tres proyectos internos con diagramas y ventanas de detalle accesibles.
-- [x] Actualizar title, description y Open Graph con el nuevo titular.
-- [x] Verificar idiomas, modales, enlaces y diseño responsive en el navegador.
+- [x] Actualizar cargo, especialización técnica y formación en herramientas de IA en ES, EN y CA.
+- [x] Añadir el curso de ciberseguridad de 2026 y el bloque de Gestión de Calidad y Proyectos.
+- [x] Verificar los tres idiomas y las vistas de escritorio y móvil.
+- [ ] Actualizar el currículum: pendiente de recibir el nuevo PDF del usuario.

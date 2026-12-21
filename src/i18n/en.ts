@@ -11,20 +11,20 @@ export const en = {
   hero: {
     downloadCv: "Download CV",
     contact: "Contact",
-    title: "AI Implementation Lead · Automation and AI applied to industry",
+    title: "AI Manager",
     subtitle: "I lead AI implementation at an industrial company, from identifying the need through to a production-ready solution. I combine Microsoft 365, Power Platform and custom development with generative AI to automate real-world processes.",
   },
   about: {
     heading: "Who am I?",
     paragraph:
-      "Industrial Organization Engineering graduate with a degree in Business Administration and a postgraduate qualification in AI Management and Data Science. I currently lead AI implementation at a packaging machinery manufacturer. My background is in quality and continuous improvement on the factory floor, so my starting point is always the process, not the technology.",
+      "Industrial Organization Engineering graduate with a degree in Business Administration and a postgraduate qualification in AI Management and Data Science. I currently lead AI implementation at a packaging machinery manufacturer. My background is in quality and continuous improvement on the factory floor, and I am specialising in Artificial Intelligence and the technical foundations that underpin it, from networking to security.",
   },
   profile: {
     heading: "Professional Profile",
     paragraphs: [
       "Hybrid business–technology profile. I guide every AI initiative from start to finish: prioritising it, analysing the process, designing the solution, implementing it and training the people who will use it.",
       "Microsoft 365 and Power Platform when they are sufficient; custom development (Python, Next.js, cloud APIs) when more is needed. Always with integrated generative AI and AI-assisted development (Claude Code).",
-      "I am also responsible for AI governance: prioritisation, return tracking, a usage policy aligned with the AI Act and Microsoft Copilot training.",
+      "I am also responsible for AI governance: prioritisation, return tracking, a usage policy aligned with the AI Act and training in Microsoft Copilot and other AI tools.",
     ],
   },
   experience: {
@@ -37,13 +37,13 @@ export const en = {
         duration: "Current",
         subRoles: [
           {
-            role: "AI Implementation Lead",
+            role: "AI Manager",
             period: "October 2026 – Present",
             highlights: [
               "AI portfolio: I manage initiatives across all departments through a digital process for requests, prioritisation and return tracking",
               "Implemented solutions: automated generation of commercial and technical documents, business applications built with Power Apps and custom web development, and Microsoft Copilot agents",
               "Integration of generative AI models with Microsoft 365, the ERP and cloud services",
-              "Governance: AI usage policy aligned with the AI Act and Microsoft Copilot training for teams",
+              "Governance: AI usage policy aligned with the AI Act and training in Microsoft Copilot and other AI tools for teams",
             ],
           },
         ],
@@ -143,6 +143,7 @@ export const en = {
       },
     ],
     complementary: [
+      { name: "Cybersecurity Management and Implementation", year: "2026" },
       { name: "Python Programming Fundamentals", year: "2026" },
       { name: "Microsoft Azure Administrator Associate Certification", year: "2026" },
       { name: "AWS Cloud Practitioner Essentials", year: "2026" },
@@ -233,6 +234,10 @@ export const en = {
       {
         title: "Adoption and governance",
         skills: ["Copilot training", "Change management", "AI policy aligned with the AI Act", "Process analysis", "Lean"],
+      },
+      {
+        title: "Quality and Project Management",
+        skills: ["Quality management systems", "Process standardisation", "Root cause analysis (8D)", "Lean and continuous improvement (A3)", "Internal and customer audits", "Cross-functional coordination", "Project management"],
       },
     ],
   },

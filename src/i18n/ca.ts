@@ -11,20 +11,20 @@ export const ca = {
   hero: {
     downloadCv: "Descarregar CV",
     contact: "Contactar",
-    title: "AI Implementation Lead · Automatització i IA aplicada a la indústria",
+    title: "AI Manager",
     subtitle: "Lidero la implantació de la intel·ligència artificial en una empresa industrial, des de la detecció de la necessitat fins a la solució en producció. Combino Microsoft 365, Power Platform i desenvolupament a mida amb IA generativa per automatitzar processos reals.",
   },
   about: {
     heading: "Qui sóc?",
     paragraph:
-      "Enginyer d'Organització Industrial i graduat en ADE, amb un postgrau en Gestió de la IA i Data Science. Actualment lidero la implantació d'IA en un fabricant de maquinària d'envasat. Vinc de la qualitat i la millora contínua a planta i, per això, el meu punt de partida sempre és el procés, no la tecnologia.",
+      "Enginyer d'Organització Industrial i graduat en ADE, amb un postgrau en Gestió de la IA i Data Science. Actualment lidero la implantació d'IA en un fabricant de maquinària d'envasat. Vinc de la qualitat i la millora contínua a planta i m'estic especialitzant en Intel·ligència Artificial i en els fonaments tècnics que la sustenten, des de les xarxes fins a la seguretat.",
   },
   profile: {
     heading: "Perfil Professional",
     paragraphs: [
       "Perfil híbrid negoci–tecnologia. Acompanyo cada iniciativa d'IA de principi a fi: prioritzar-la, analitzar el procés, dissenyar la solució, implantar-la i formar qui la farà servir.",
       "Microsoft 365 i Power Platform quan n'hi ha prou; desenvolupament propi (Python, Next.js, APIs al núvol) quan cal alguna cosa més. Sempre amb IA generativa integrada i amb desenvolupament assistit per IA (Claude Code).",
-      "També m'encarrego del govern de la IA: priorització, seguiment del retorn, una política d'ús alineada amb l'AI Act i la formació en Microsoft Copilot.",
+      "També m'encarrego del govern de la IA: priorització, seguiment del retorn, una política d'ús alineada amb l'AI Act i la formació en Microsoft Copilot i altres eines d'IA.",
     ],
   },
   experience: {
@@ -37,13 +37,13 @@ export const ca = {
         duration: "Actual",
         subRoles: [
           {
-            role: "AI Implementation Lead",
+            role: "AI Manager",
             period: "Octubre 2026 – Actualitat",
             highlights: [
               "Cartera d'IA: gestiono les iniciatives de tots els departaments, amb un procés digital de peticions, priorització i seguiment del retorn",
               "Solucions implantades: generació automàtica de documents comercials i tècnics, aplicacions de negoci amb Power Apps i desenvolupament web propi, i agents de Microsoft Copilot",
               "Integració de models d'IA generativa amb Microsoft 365, l'ERP i serveis al núvol",
-              "Govern: política d'ús d'IA alineada amb l'AI Act i formació en Microsoft Copilot per als equips",
+              "Govern: política d'ús d'IA alineada amb l'AI Act i formació en Microsoft Copilot i altres eines d'IA per als equips",
             ],
           },
         ],
@@ -143,6 +143,7 @@ export const ca = {
       },
     ],
     complementary: [
+      { name: "Gestió i Implementació de la Ciberseguretat", year: "2026" },
       { name: "Fonaments de Programació en Python", year: "2026" },
       { name: "Certificació Microsoft Azure Administrator Associate", year: "2026" },
       { name: "AWS Cloud Practitioner Essentials", year: "2026" },
@@ -233,6 +234,10 @@ export const ca = {
       {
         title: "Adopció i govern",
         skills: ["Formació en Copilot", "Gestió del canvi", "Política d'IA alineada amb l'AI Act", "Anàlisi de processos", "Lean"],
+      },
+      {
+        title: "Gestió de Qualitat i Projectes",
+        skills: ["Sistemes de gestió de qualitat", "Estandardització de processos", "Anàlisi de causa arrel (8D)", "Lean i millora contínua (A3)", "Auditories internes i de client", "Coordinació multifuncional", "Gestió de projectes"],
       },
     ],
   },
